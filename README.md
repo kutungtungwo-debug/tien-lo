@@ -76,7 +76,10 @@ Tiên Lộ là game **offline, miễn phí**, xem tiến trình cảnh giới l�
 
 ## Cách chạy
 
-*Sẽ bổ sung khi có bản build đầu tiên.*
+Yêu cầu: .NET SDK 8, Godot 4 bản .NET.
+
+- Chạy test: `dotnet test`
+- Chạy game: mở thư mục `src/Game` bằng Godot, bấm Build rồi F5.
 
 ## Dữ liệu người chơi
 
