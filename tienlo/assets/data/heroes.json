@@ -1,0 +1,218 @@
+﻿[
+    {
+        "id":  "hero-tp-01",
+        "name":  "Trang Phục #01",
+        "gender":  "nam",
+        "file":  "res://assets/sprites/heroes/hero-tp-01.png",
+        "width":  2460,
+        "height":  60
+    },
+    {
+        "id":  "hero-tp-02",
+        "name":  "Trang Phục #02",
+        "gender":  "nu",
+        "file":  "res://assets/sprites/heroes/hero-tp-02.png",
+        "width":  2378,
+        "height":  58
+    },
+    {
+        "id":  "hero-tp-03",
+        "name":  "Trang Phục #03",
+        "gender":  "nam",
+        "file":  "res://assets/sprites/heroes/hero-tp-03.png",
+        "width":  2296,
+        "height":  56
+    },
+    {
+        "id":  "hero-tp-04",
+        "name":  "Trang Phục #04",
+        "gender":  "nu",
+        "file":  "res://assets/sprites/heroes/hero-tp-04.png",
+        "width":  2378,
+        "height":  58
+    },
+    {
+        "id":  "hero-tp-05",
+        "name":  "Trang Phục #05",
+        "gender":  "nam",
+        "file":  "res://assets/sprites/heroes/hero-tp-05.png",
+        "width":  2296,
+        "height":  56
+    },
+    {
+        "id":  "hero-tp-06",
+        "name":  "Trang Phục #06",
+        "gender":  "nu",
+        "file":  "res://assets/sprites/heroes/hero-tp-06.png",
+        "width":  2378,
+        "height":  58
+    },
+    {
+        "id":  "hero-tp-07",
+        "name":  "Trang Phục #07",
+        "gender":  "nam",
+        "file":  "res://assets/sprites/heroes/hero-tp-07.png",
+        "width":  2378,
+        "height":  58
+    },
+    {
+        "id":  "hero-tp-08",
+        "name":  "Trang Phục #08",
+        "gender":  "nu",
+        "file":  "res://assets/sprites/heroes/hero-tp-08.png",
+        "width":  2378,
+        "height":  58
+    },
+    {
+        "id":  "hero-tp-09",
+        "name":  "Trang Phục #09",
+        "gender":  "nam",
+        "file":  "res://assets/sprites/heroes/hero-tp-09.png",
+        "width":  2378,
+        "height":  58
+    },
+    {
+        "id":  "hero-tp-10",
+        "name":  "Trang Phục #10",
+        "gender":  "nu",
+        "file":  "res://assets/sprites/heroes/hero-tp-10.png",
+        "width":  2296,
+        "height":  56
+    },
+    {
+        "id":  "hero-tp-11",
+        "name":  "Trang Phục #11",
+        "gender":  "nam",
+        "file":  "res://assets/sprites/heroes/hero-tp-11.png",
+        "width":  2378,
+        "height":  58
+    },
+    {
+        "id":  "hero-tp-12",
+        "name":  "Trang Phục #12",
+        "gender":  "nu",
+        "file":  "res://assets/sprites/heroes/hero-tp-12.png",
+        "width":  2378,
+        "height":  58
+    },
+    {
+        "id":  "hero-tp-13",
+        "name":  "Trang Phục #13",
+        "gender":  "nam",
+        "file":  "res://assets/sprites/heroes/hero-tp-13.png",
+        "width":  2378,
+        "height":  58
+    },
+    {
+        "id":  "hero-tp-14",
+        "name":  "Trang Phục #14",
+        "gender":  "nu",
+        "file":  "res://assets/sprites/heroes/hero-tp-14.png",
+        "width":  2378,
+        "height":  58
+    },
+    {
+        "id":  "hero-tp-15",
+        "name":  "Trang Phục #15",
+        "gender":  "nam",
+        "file":  "res://assets/sprites/heroes/hero-tp-15.png",
+        "width":  2378,
+        "height":  58
+    },
+    {
+        "id":  "hero-tp-16",
+        "name":  "Trang Phục #16",
+        "gender":  "nu",
+        "file":  "res://assets/sprites/heroes/hero-tp-16.png",
+        "width":  2460,
+        "height":  60
+    },
+    {
+        "id":  "hero-tp-18",
+        "name":  "Trang Phục #18",
+        "gender":  "nam",
+        "file":  "res://assets/sprites/heroes/hero-tp-18.png",
+        "width":  2542,
+        "height":  62
+    },
+    {
+        "id":  "hero-tp-19",
+        "name":  "Trang Phục #19",
+        "gender":  "nu",
+        "file":  "res://assets/sprites/heroes/hero-tp-19.png",
+        "width":  2460,
+        "height":  60
+    },
+    {
+        "id":  "hero-tp-custom-bang",
+        "name":  "Băng Phách Đạo Bào",
+        "gender":  "nam",
+        "file":  "res://assets/sprites/heroes/hero-tp-custom-bang.png",
+        "width":  2460,
+        "height":  60
+    },
+    {
+        "id":  "hero-tp-custom-hoa",
+        "name":  "Xích Diễm Chiến Bào",
+        "gender":  "nu",
+        "file":  "res://assets/sprites/heroes/hero-tp-custom-hoa.png",
+        "width":  2378,
+        "height":  58
+    },
+    {
+        "id":  "hero-tp-custom-huyet",
+        "name":  "Huyết Nguyệt Ma Bào",
+        "gender":  "nam",
+        "file":  "res://assets/sprites/heroes/hero-tp-custom-huyet.png",
+        "width":  2378,
+        "height":  58
+    },
+    {
+        "id":  "hero-tp-custom-kim",
+        "name":  "Hoàng Kim Kiếm Tôn",
+        "gender":  "nu",
+        "file":  "res://assets/sprites/heroes/hero-tp-custom-kim.png",
+        "width":  2296,
+        "height":  56
+    },
+    {
+        "id":  "hero-tp-custom-loi",
+        "name":  "Tử Lôi Tiên Y",
+        "gender":  "nam",
+        "file":  "res://assets/sprites/heroes/hero-tp-custom-loi.png",
+        "width":  2296,
+        "height":  56
+    },
+    {
+        "id":  "hero-tp-custom-moc",
+        "name":  "Thanh Mộc Đan Y",
+        "gender":  "nu",
+        "file":  "res://assets/sprites/heroes/hero-tp-custom-moc.png",
+        "width":  2378,
+        "height":  58
+    },
+    {
+        "id":  "hero-tp-new-daulap",
+        "name":  "Kiếm Khách Đấu Lạp",
+        "gender":  "nam",
+        "file":  "res://assets/sprites/heroes/hero-tp-new-daulap.png",
+        "width":  2460,
+        "height":  60
+    },
+    {
+        "id":  "hero-tp-new-maton",
+        "name":  "Ma Tôn Sừng Quỷ",
+        "gender":  "nu",
+        "file":  "res://assets/sprites/heroes/hero-tp-new-maton.png",
+        "width":  2378,
+        "height":  58
+    },
+    {
+        "id":  "hero-tp-new-phapluan",
+        "name":  "Tiên Tôn Pháp Luân",
+        "gender":  "nam",
+        "file":  "res://assets/sprites/heroes/hero-tp-new-phapluan.png",
+        "width":  2296,
+        "height":  56
+    }
+]

@@ -1,0 +1,207 @@
+[gd_scene format=3 uid="uid://ruucwwiadn6n"]
+
+[ext_resource type="Script" uid="uid://dmd4nc6k4o5r6" path="res://src/UI/CharacterSelect.cs" id="1_charselect"]
+[ext_resource type="Texture2D" uid="uid://c4juvn36ta85u" path="res://assets/backgrounds/sect_altar_bg.jpg" id="2_bg"]
+
+[node name="CharacterSelect" type="Control" unique_id=547745249]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_charselect")
+
+[node name="BackdropFill" type="ColorRect" parent="." unique_id=212328920]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.07, 0.11, 0.18, 1)
+
+[node name="Background" type="TextureRect" parent="." unique_id=1121162306]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TitleLabel" type="Label" parent="." unique_id=1086487457]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -280.0
+offset_top = 20.0
+offset_right = 280.0
+offset_bottom = 64.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 0.93, 0.65, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 30
+text = "TIÊN LỘ — CHỌN TÔNG MÔN"
+horizontal_alignment = 1
+
+[node name="PreviewAnchor" type="Node2D" parent="." unique_id=1566931849]
+z_as_relative = false
+position = Vector2(640, 430)
+
+[node name="CharacterPreview" type="AnimatedSprite2D" parent="PreviewAnchor" unique_id=1119824715]
+scale = Vector2(2.2, 2.2)
+
+[node name="HeroPickerBar" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -210.0
+offset_top = -142.0
+offset_right = 210.0
+offset_bottom = -104.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="PrevHeroBtn" type="Button" parent="HeroPickerBar"]
+layout_mode = 2
+text = "< Trước"
+
+[node name="HeroLabel" type="Label" parent="HeroPickerBar"]
+custom_minimum_size = Vector2(230, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.92, 0.55, 1)
+text = "1/30: Bang Y Han Bang Nam"
+horizontal_alignment = 1
+
+[node name="NextHeroBtn" type="Button" parent="HeroPickerBar"]
+layout_mode = 2
+text = "Sau >"
+
+[node name="LeftPanel" type="PanelContainer" parent="." unique_id=109908580]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 96.0
+offset_right = 370.0
+offset_bottom = 520.0
+
+[node name="VBox" type="VBoxContainer" parent="LeftPanel" unique_id=1450418811]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="NameHeader" type="Label" parent="LeftPanel/VBox" unique_id=1387333704]
+layout_mode = 2
+text = "Đạo Hiệu (Tên nhân vật):"
+
+[node name="NameInput" type="LineEdit" parent="LeftPanel/VBox" unique_id=300526946]
+layout_mode = 2
+text = "Lâm Phong"
+placeholder_text = "Nhập đạo hiệu..."
+
+[node name="SectHeader" type="Label" parent="LeftPanel/VBox" unique_id=625505269]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.85, 0.4, 1)
+text = "1. Chọn Tông Môn:"
+
+[node name="SectBtn0" type="Button" parent="LeftPanel/VBox" unique_id=200436664]
+layout_mode = 2
+text = "Thanh Vân Kiếm Tông"
+
+[node name="SectBtn1" type="Button" parent="LeftPanel/VBox" unique_id=1059288949]
+layout_mode = 2
+text = "Huyền Băng Cung"
+
+[node name="SectBtn2" type="Button" parent="LeftPanel/VBox" unique_id=1895371257]
+layout_mode = 2
+text = "Viêm Dương Cốc"
+
+[node name="SectDesc" type="Label" parent="LeftPanel/VBox" unique_id=398598858]
+layout_mode = 2
+text = "Mô tả tông môn"
+autowrap_mode = 2
+
+[node name="RightPanel" type="PanelContainer" parent="." unique_id=52153719]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -370.0
+offset_top = 96.0
+offset_right = -32.0
+offset_bottom = 520.0
+grow_horizontal = 0
+
+[node name="VBox" type="VBoxContainer" parent="RightPanel" unique_id=539395065]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="PathHeader" type="Label" parent="RightPanel/VBox" unique_id=3621266]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.55, 0.9, 1, 1)
+text = "2. Chọn Thể Loại Tu Luyện:"
+
+[node name="PathBtn0" type="Button" parent="RightPanel/VBox" unique_id=1895893139]
+layout_mode = 2
+text = "Kiếm Tu (Xuyên mục tiêu)"
+
+[node name="PathBtn1" type="Button" parent="RightPanel/VBox" unique_id=232007929]
+layout_mode = 2
+text = "Lôi Tu (Tăng sát thương)"
+
+[node name="PathBtn2" type="Button" parent="RightPanel/VBox" unique_id=792791852]
+layout_mode = 2
+text = "Đan Tu (Tăng Tu Vi nhận)"
+
+[node name="PathDesc" type="Label" parent="RightPanel/VBox" unique_id=1122430094]
+layout_mode = 2
+text = "Mô tả thể loại"
+autowrap_mode = 2
+
+[node name="SummaryLabel" type="Label" parent="RightPanel/VBox" unique_id=1930676776]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.9, 0.5, 1)
+text = "Tông môn / Thể loại"
+autowrap_mode = 2
+
+[node name="StartButton" type="Button" parent="." unique_id=1874857932]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -220.0
+offset_top = -84.0
+offset_right = 40.0
+offset_bottom = -32.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 20
+text = "BƯỚC VÀO TIÊN LỘ"
+
+[node name="ContinueButton" type="Button" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 60.0
+offset_top = -84.0
+offset_right = 240.0
+offset_bottom = -32.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 20
+text = "TIẾP TỤC"

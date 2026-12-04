@@ -1,0 +1,9 @@
+# Godot 4+ & .NET specific ignores
+.godot/
+/android/
+builds/
+bin/
+obj/
+*.exe
+*.pck
+*.zip

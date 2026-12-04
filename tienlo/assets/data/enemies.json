@@ -1,0 +1,58 @@
+[
+  {
+	"id": "yeu_soi",
+	"name": "Huyết Lang",
+	"maxHp": 45,
+	"speed": 115,
+	"damage": 10,
+	"attackRange": 68,
+	"detectRange": 300,
+	"expReward": 20,
+	"dropItemId": "yeu_dan_1",
+	"dropChance": 0.45,
+	"isRanged": false,
+	"isBoss": false
+  },
+  {
+	"id": "doc_xa",
+	"name": "Thanh Độc Xà",
+	"maxHp": 35,
+	"speed": 125,
+	"damage": 12,
+	"attackRange": 230,
+	"detectRange": 340,
+	"expReward": 25,
+	"dropItemId": "linh_thao_1",
+	"dropChance": 0.5,
+	"isRanged": true,
+	"isBoss": false
+  },
+  {
+	"id": "hac_quy",
+	"name": "Hắc Giáp Yêu",
+	"maxHp": 130,
+	"speed": 85,
+	"damage": 22,
+	"attackRange": 80,
+	"detectRange": 320,
+	"expReward": 65,
+	"dropItemId": "yeu_dan_2",
+	"dropChance": 0.7,
+	"isRanged": false,
+	"isBoss": false
+  },
+  {
+	"id": "yeu_vuong",
+	"name": "Huyết Ngục Yêu Vương",
+	"maxHp": 1200,
+	"speed": 105,
+	"damage": 35,
+	"attackRange": 105,
+	"detectRange": 480,
+	"expReward": 500,
+	"dropItemId": "boss_core",
+	"dropChance": 1.0,
+	"isRanged": false,
+	"isBoss": true
+  }
+]

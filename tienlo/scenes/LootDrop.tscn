@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://src/Gameplay/LootDrop.cs" id="1_loot"]
+[ext_resource type="Texture2D" path="res://assets/sprites/pickup-linh-quang.png" id="2_tex"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_loot"]
+radius = 14.0
+
+[node name="LootDrop" type="Area2D"]
+script = ExtResource("1_loot")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_loot")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(2.0, 2.0)
+texture = ExtResource("2_tex")

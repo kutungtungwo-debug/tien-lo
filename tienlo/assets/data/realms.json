@@ -1,0 +1,47 @@
+[
+  {
+	"id": "pham_nhan",
+	"name": "Phàm Nhân",
+	"maxLevel": 5,
+	"tuViRequired": 100,
+	"hpBonus": 0,
+	"attackBonus": 0,
+	"speedBonus": 0
+  },
+  {
+	"id": "luyen_khi",
+	"name": "Luyện Khí",
+	"maxLevel": 10,
+	"tuViRequired": 250,
+	"hpBonus": 40,
+	"attackBonus": 6,
+	"speedBonus": 15
+  },
+  {
+	"id": "truc_co",
+	"name": "Trúc Cơ",
+	"maxLevel": 18,
+	"tuViRequired": 600,
+	"hpBonus": 100,
+	"attackBonus": 15,
+	"speedBonus": 30
+  },
+  {
+	"id": "kim_dan",
+	"name": "Kim Đan",
+	"maxLevel": 28,
+	"tuViRequired": 1400,
+	"hpBonus": 220,
+	"attackBonus": 30,
+	"speedBonus": 45
+  },
+  {
+	"id": "nguyen_anh",
+	"name": "Nguyên Anh",
+	"maxLevel": 40,
+	"tuViRequired": 3000,
+	"hpBonus": 450,
+	"attackBonus": 60,
+	"speedBonus": 60
+  }
+]

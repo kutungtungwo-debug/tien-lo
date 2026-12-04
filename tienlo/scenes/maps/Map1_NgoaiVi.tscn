@@ -1,0 +1,64 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/Enemy.tscn" id="1_enemy"]
+[ext_resource type="PackedScene" path="res://scenes/HerbNode.tscn" id="2_herb"]
+[ext_resource type="PackedScene" path="res://scenes/MapPortal.tscn" id="3_portal"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wall_h"]
+size = Vector2(1280, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wall_v"]
+size = Vector2(40, 880)
+
+[node name="Ngoại Vi Sơn Môn" type="Node2D"]
+
+[node name="Floor" type="ColorRect" parent="."]
+offset_left = -600.0
+offset_top = -400.0
+offset_right = 600.0
+offset_bottom = 400.0
+color = Color(0.12, 0.18, 0.13, 1)
+
+[node name="SpawnPoint" type="Marker2D" parent="."]
+position = Vector2(-420, 0)
+
+[node name="SpawnFromNext" type="Marker2D" parent="."]
+position = Vector2(420, 0)
+
+[node name="MapBounds" type="StaticBody2D" parent="."]
+
+[node name="TopWall" type="CollisionShape2D" parent="MapBounds"]
+position = Vector2(0, -420)
+shape = SubResource("RectangleShape2D_wall_h")
+
+[node name="BottomWall" type="CollisionShape2D" parent="MapBounds"]
+position = Vector2(0, 420)
+shape = SubResource("RectangleShape2D_wall_h")
+
+[node name="LeftWall" type="CollisionShape2D" parent="MapBounds"]
+position = Vector2(-620, 0)
+shape = SubResource("RectangleShape2D_wall_v")
+
+[node name="RightWall" type="CollisionShape2D" parent="MapBounds"]
+position = Vector2(620, 0)
+shape = SubResource("RectangleShape2D_wall_v")
+
+[node name="Herb1" parent="." instance=ExtResource("2_herb")]
+position = Vector2(-180, -180)
+
+[node name="Herb2" parent="." instance=ExtResource("2_herb")]
+position = Vector2(140, 210)
+
+[node name="Enemy_Soi1" parent="." instance=ExtResource("1_enemy")]
+position = Vector2(-50, -80)
+
+[node name="Enemy_Soi2" parent="." instance=ExtResource("1_enemy")]
+position = Vector2(180, -120)
+
+[node name="Enemy_Soi3" parent="." instance=ExtResource("1_enemy")]
+position = Vector2(260, 120)
+
+[node name="PortalToMap2" parent="." instance=ExtResource("3_portal")]
+position = Vector2(510, 0)
+TargetMapPath = "res://scenes/maps/Map2_BiCanh.tscn"
+TargetSpawnName = "SpawnPoint"

@@ -1,0 +1,28 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://src/Gameplay/MapPortal.cs" id="1_portal"]
+[ext_resource type="Texture2D" path="res://assets/tilesets/dp-dai-truyen-tong-m.png" id="2_altar"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_portal"]
+radius = 30.0
+
+[node name="MapPortal" type="Area2D"]
+script = ExtResource("1_portal")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_portal")
+
+[node name="AltarSprite" type="Sprite2D" parent="."]
+z_index = -1
+texture = ExtResource("2_altar")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+scale = Vector2(0.8, 0.8)
+
+[node name="Label" type="Label" parent="."]
+offset_left = -58.0
+offset_top = -58.0
+offset_right = 58.0
+offset_bottom = -35.0
+text = "Đài Truyền Tống"
+horizontal_alignment = 1

@@ -1,0 +1,355 @@
+[gd_scene load_steps=16 format=3]
+
+[ext_resource type="Script" path="res://src/UI/InventoryModal.cs" id="1_invmodal"]
+[ext_resource type="Texture2D" path="res://assets/ui/ui-frame.png" id="2_frame"]
+[ext_resource type="Texture2D" path="res://assets/ui/ui-frame-thin.png" id="3_framethin"]
+[ext_resource type="Texture2D" path="res://assets/ui/ui-btn-lg.png" id="4_btnlg"]
+[ext_resource type="Texture2D" path="res://assets/ui/ui-btn-lg-alt.png" id="5_btnalt"]
+[ext_resource type="Texture2D" path="res://assets/ui/ui-ic-tui.png" id="6_ictui"]
+[ext_resource type="Texture2D" path="res://assets/ui/ui-ic-dong-phu.png" id="7_ickho"]
+[ext_resource type="Texture2D" path="res://assets/ui/ui-ic-cong-phap.png" id="8_iccp"]
+[ext_resource type="Texture2D" path="res://assets/ui/ui-ic-dan.png" id="9_icdan"]
+[ext_resource type="Texture2D" path="res://assets/ui/ui-k-atk.png" id="10_atk"]
+[ext_resource type="Texture2D" path="res://assets/ui/dp-dai-truyen-tong-m.png" id="11_circle"]
+[ext_resource type="Texture2D" path="res://assets/ui/gear-thanh-van-kiem.png" id="12_sword"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTex_main"]
+texture = ExtResource("2_frame")
+texture_margin_left = 10.0
+texture_margin_top = 10.0
+texture_margin_right = 10.0
+texture_margin_bottom = 10.0
+modulate_color = Color(0.85, 0.78, 1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTex_panel"]
+texture = ExtResource("3_framethin")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+modulate_color = Color(0.85, 0.8, 1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTex_btn_gold"]
+texture = ExtResource("4_btnlg")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 6.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTex_btn_alt"]
+texture = ExtResource("5_btnalt")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 6.0
+
+[node name="InventoryModal" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_invmodal")
+
+[node name="Dimmer" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.6)
+
+[node name="Window" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -460.0
+offset_top = -290.0
+offset_right = 460.0
+offset_bottom = 290.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTex_main")
+
+[node name="CloseBtn" type="Button" parent="Window"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -36.0
+offset_top = 4.0
+offset_right = -4.0
+offset_bottom = 36.0
+grow_horizontal = 0
+theme_override_colors/font_color = Color(1, 0.9, 0.85, 1)
+theme_override_styles/normal = SubResource("StyleBoxTex_btn_gold")
+text = "X"
+
+[node name="MainHBox" type="HBoxContainer" parent="Window"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 14.0
+offset_top = 14.0
+offset_right = -14.0
+offset_bottom = -14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+
+[node name="LeftTabs" type="VBoxContainer" parent="Window/MainHBox"]
+custom_minimum_size = Vector2(96, 0)
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TabBag" type="Button" parent="Window/MainHBox/LeftTabs"]
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+theme_override_styles/normal = SubResource("StyleBoxTex_btn_gold")
+text = "Trang bị"
+icon = ExtResource("6_ictui")
+icon_alignment = 1
+vertical_icon_alignment = 0
+expand_icon = true
+
+[node name="TabHerb" type="Button" parent="Window/MainHBox/LeftTabs"]
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+theme_override_styles/normal = SubResource("StyleBoxTex_btn_alt")
+text = "Linh Thảo"
+icon = ExtResource("7_ickho")
+icon_alignment = 1
+vertical_icon_alignment = 0
+expand_icon = true
+
+[node name="TabCore" type="Button" parent="Window/MainHBox/LeftTabs"]
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+theme_override_styles/normal = SubResource("StyleBoxTex_btn_alt")
+text = "Yêu Đan"
+icon = ExtResource("8_iccp")
+icon_alignment = 1
+vertical_icon_alignment = 0
+expand_icon = true
+
+[node name="TabRefine" type="Button" parent="Window/MainHBox/LeftTabs"]
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+theme_override_styles/normal = SubResource("StyleBoxTex_btn_alt")
+text = "Luyện đan"
+icon = ExtResource("9_icdan")
+icon_alignment = 1
+vertical_icon_alignment = 0
+expand_icon = true
+
+[node name="TabFashion" type="Button" parent="Window/MainHBox/LeftTabs"]
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+theme_override_styles/normal = SubResource("StyleBoxTex_btn_alt")
+text = "Thời trang"
+icon = ExtResource("8_iccp")
+icon_alignment = 1
+vertical_icon_alignment = 0
+expand_icon = true
+
+[node name="CenterPanel" type="PanelContainer" parent="Window/MainHBox"]
+custom_minimum_size = Vector2(360, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTex_panel")
+
+[node name="VBox" type="VBoxContainer" parent="Window/MainHBox/CenterPanel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Header" type="PanelContainer" parent="Window/MainHBox/CenterPanel/VBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTex_panel")
+
+[node name="DaoHaoLabel" type="Label" parent="Window/MainHBox/CenterPanel/VBox/Header"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.92, 0.6, 1)
+text = "Lâm Phong"
+horizontal_alignment = 1
+
+[node name="StageRow" type="HBoxContainer" parent="Window/MainHBox/CenterPanel/VBox"]
+custom_minimum_size = Vector2(0, 260)
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="LeftEquipCol" type="VBoxContainer" parent="Window/MainHBox/CenterPanel/VBox/StageRow"]
+custom_minimum_size = Vector2(56, 0)
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 8
+
+[node name="SlotWeapon" type="PanelContainer" parent="Window/MainHBox/CenterPanel/VBox/StageRow/LeftEquipCol"]
+custom_minimum_size = Vector2(54, 54)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTex_panel")
+
+[node name="Icon" type="TextureRect" parent="Window/MainHBox/CenterPanel/VBox/StageRow/LeftEquipCol/SlotWeapon"]
+layout_mode = 2
+texture = ExtResource("12_sword")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SlotRobe" type="PanelContainer" parent="Window/MainHBox/CenterPanel/VBox/StageRow/LeftEquipCol"]
+custom_minimum_size = Vector2(54, 54)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTex_panel")
+
+[node name="SlotBoots" type="PanelContainer" parent="Window/MainHBox/CenterPanel/VBox/StageRow/LeftEquipCol"]
+custom_minimum_size = Vector2(54, 54)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTex_panel")
+
+[node name="StageBox" type="PanelContainer" parent="Window/MainHBox/CenterPanel/VBox/StageRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxTex_panel")
+
+[node name="AltarRect" type="TextureRect" parent="Window/MainHBox/CenterPanel/VBox/StageRow/StageBox"]
+modulate = Color(0.75, 0.65, 1, 0.85)
+layout_mode = 2
+texture = ExtResource("11_circle")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PreviewRoot" type="Node2D" parent="Window/MainHBox/CenterPanel/VBox/StageRow/StageBox"]
+position = Vector2(110, 118)
+
+[node name="CharPreview" type="AnimatedSprite2D" parent="Window/MainHBox/CenterPanel/VBox/StageRow/StageBox/PreviewRoot"]
+scale = Vector2(2.4, 2.4)
+
+[node name="RealmLabel" type="Label" parent="Window/MainHBox/CenterPanel/VBox/StageRow/StageBox"]
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_colors/font_color = Color(1, 0.85, 0.35, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 3
+text = "Phàm Nhân · Cấp 1"
+horizontal_alignment = 1
+
+[node name="RightEquipCol" type="VBoxContainer" parent="Window/MainHBox/CenterPanel/VBox/StageRow"]
+custom_minimum_size = Vector2(56, 0)
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 8
+
+[node name="SlotNeck" type="PanelContainer" parent="Window/MainHBox/CenterPanel/VBox/StageRow/RightEquipCol"]
+custom_minimum_size = Vector2(54, 54)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTex_panel")
+
+[node name="SlotRing" type="PanelContainer" parent="Window/MainHBox/CenterPanel/VBox/StageRow/RightEquipCol"]
+custom_minimum_size = Vector2(54, 54)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTex_panel")
+
+[node name="SlotArtifact" type="PanelContainer" parent="Window/MainHBox/CenterPanel/VBox/StageRow/RightEquipCol"]
+custom_minimum_size = Vector2(54, 54)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTex_panel")
+
+[node name="PowerRow" type="HBoxContainer" parent="Window/MainHBox/CenterPanel/VBox"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 8
+
+[node name="SwordIcon" type="TextureRect" parent="Window/MainHBox/CenterPanel/VBox/PowerRow"]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+texture = ExtResource("10_atk")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PowerLabel" type="Label" parent="Window/MainHBox/CenterPanel/VBox/PowerRow"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.85, 0.3, 1)
+theme_override_font_sizes/font_size = 18
+text = "Lực Chiến: 380"
+
+[node name="StatsHBox" type="HBoxContainer" parent="Window/MainHBox/CenterPanel/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 14
+
+[node name="LeftStats" type="Label" parent="Window/MainHBox/CenterPanel/VBox/StatsHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 13
+text = "HP: 100/100"
+
+[node name="RightStats" type="Label" parent="Window/MainHBox/CenterPanel/VBox/StatsHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 13
+text = "Thể loại: Kiếm Tu"
+
+[node name="RightPanel" type="PanelContainer" parent="Window/MainHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxTex_panel")
+
+[node name="VBox" type="VBoxContainer" parent="Window/MainHBox/RightPanel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="FilterBar" type="HBoxContainer" parent="Window/MainHBox/RightPanel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="BagHeader" type="Label" parent="Window/MainHBox/RightPanel/VBox/FilterBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 0.88, 0.45, 1)
+text = "Túi Vật Liệu (Bộ 1)"
+
+[node name="Scroll" type="ScrollContainer" parent="Window/MainHBox/RightPanel/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ItemGrid" type="GridContainer" parent="Window/MainHBox/RightPanel/VBox/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 6
+columns = 5
+
+[node name="DetailLabel" type="Label" parent="Window/MainHBox/RightPanel/VBox"]
+custom_minimum_size = Vector2(0, 38)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.85, 0.92, 1, 1)
+theme_override_font_sizes/font_size = 12
+text = "Chọn một vật liệu trong túi để xem chi tiết."
+autowrap_mode = 2
+
+[node name="BottomBar" type="HBoxContainer" parent="Window/MainHBox/RightPanel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="SlotCountLabel" type="Label" parent="Window/MainHBox/RightPanel/VBox/BottomBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0/30"
+
+[node name="RefineOneBtn" type="Button" parent="Window/MainHBox/RightPanel/VBox/BottomBar"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTex_btn_alt")
+text = "Luyện hóa 1"
+
+[node name="RefineAllBtn" type="Button" parent="Window/MainHBox/RightPanel/VBox/BottomBar"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTex_btn_gold")
+text = "Luyện hóa hết [R]"

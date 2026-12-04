@@ -1,0 +1,37 @@
+[
+  {
+	"id": "linh_thao_1",
+	"name": "Tụ Linh Thảo",
+	"description": "Linh thảo mọc ở ngoại vi, luyện hóa tăng 25 Tu Vi.",
+	"tuViGain": 25,
+	"rarity": "common"
+  },
+  {
+	"id": "yeu_dan_1",
+	"name": "Yêu Đan (Sơ Cấp)",
+	"description": "Nội đan của yêu thú cấp thấp, tăng 40 Tu Vi.",
+	"tuViGain": 40,
+	"rarity": "common"
+  },
+  {
+	"id": "linh_thao_2",
+	"name": "Xích Huyết Chi",
+	"description": "Linh dược quý trong bí cảnh rừng sâu, tăng 90 Tu Vi.",
+	"tuViGain": 90,
+	"rarity": "rare"
+  },
+  {
+	"id": "yeu_dan_2",
+	"name": "Yêu Đan (Trung Cấp)",
+	"description": "Nội đan tinh thuần của yêu thú tinh anh, tăng 140 Tu Vi.",
+	"tuViGain": 140,
+	"rarity": "rare"
+  },
+  {
+	"id": "boss_core",
+	"name": "Yêu Vương Hạch Tâm",
+	"description": "Hạch tâm của Yêu Vương trấn giữ tế đàn, tăng 500 Tu Vi.",
+	"tuViGain": 500,
+	"rarity": "epic"
+  }
+]

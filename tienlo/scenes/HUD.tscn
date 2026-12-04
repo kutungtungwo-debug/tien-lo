@@ -1,0 +1,336 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://src/UI/HUD.cs" id="1_hud"]
+[ext_resource type="Script" path="res://src/UI/MinimapControl.cs" id="2_minimap"]
+[ext_resource type="PackedScene" path="res://scenes/InventoryModal.tscn" id="3_invmodal"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hp"]
+bg_color = Color(0.8, 0.18, 0.2, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mana"]
+bg_color = Color(0.18, 0.5, 0.9, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rage"]
+bg_color = Color(0.92, 0.55, 0.12, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tuvi"]
+bg_color = Color(0.62, 0.25, 0.85, 1)
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_hud")
+
+[node name="TopLeftCard" type="PanelContainer" parent="."]
+offset_left = 12.0
+offset_top = 12.0
+offset_right = 370.0
+offset_bottom = 148.0
+
+[node name="HBox" type="HBoxContainer" parent="TopLeftCard"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="AvatarBox" type="PanelContainer" parent="TopLeftCard/HBox"]
+custom_minimum_size = Vector2(84, 0)
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="TopLeftCard/HBox/AvatarBox"]
+layout_mode = 2
+alignment = 1
+
+[node name="AvatarRect" type="TextureRect" parent="TopLeftCard/HBox/AvatarBox/VBox"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="RealmLabel" type="Label" parent="TopLeftCard/HBox/AvatarBox/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.88, 0.45, 1)
+theme_override_font_sizes/font_size = 12
+text = "Phàm Nhân"
+horizontal_alignment = 1
+
+[node name="StatsVBox" type="VBoxContainer" parent="TopLeftCard/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="HeaderRow" type="HBoxContainer" parent="TopLeftCard/HBox/StatsVBox"]
+layout_mode = 2
+
+[node name="NameLabel" type="Label" parent="TopLeftCard/HBox/StatsVBox/HeaderRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 13
+text = "Lâm Phong"
+
+[node name="PowerLabel" type="Label" parent="TopLeftCard/HBox/StatsVBox/HeaderRow"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.85, 0.35, 1)
+theme_override_font_sizes/font_size = 13
+text = "Lực chiến: 380"
+
+[node name="HpBar" type="ProgressBar" parent="TopLeftCard/HBox/StatsVBox"]
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+theme_override_styles/fill = SubResource("StyleBoxFlat_hp")
+show_percentage = false
+
+[node name="HpValue" type="Label" parent="TopLeftCard/HBox/StatsVBox/HpBar"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 11
+text = "Sinh lực 100/100"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ManaBar" type="ProgressBar" parent="TopLeftCard/HBox/StatsVBox"]
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+theme_override_styles/fill = SubResource("StyleBoxFlat_mana")
+show_percentage = false
+
+[node name="ManaValue" type="Label" parent="TopLeftCard/HBox/StatsVBox/ManaBar"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 11
+text = "Linh lực 100/100"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RageBar" type="ProgressBar" parent="TopLeftCard/HBox/StatsVBox"]
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+theme_override_styles/fill = SubResource("StyleBoxFlat_rage")
+show_percentage = false
+
+[node name="RageValue" type="Label" parent="TopLeftCard/HBox/StatsVBox/RageBar"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 11
+text = "Nộ 0%"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TuViBar" type="ProgressBar" parent="TopLeftCard/HBox/StatsVBox"]
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+theme_override_styles/fill = SubResource("StyleBoxFlat_tuvi")
+show_percentage = false
+
+[node name="TuViValue" type="Label" parent="TopLeftCard/HBox/StatsVBox/TuViBar"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 11
+text = "Linh khí 0.0%"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="QuestPanel" type="PanelContainer" parent="."]
+offset_left = 12.0
+offset_top = 156.0
+offset_right = 310.0
+offset_bottom = 220.0
+
+[node name="VBox" type="VBoxContainer" parent="QuestPanel"]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="QuestTitle" type="Label" parent="QuestPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.85, 0.4, 1)
+theme_override_font_sizes/font_size = 12
+text = "Mục tiêu tu luyện"
+
+[node name="EliteProgressLabel" type="Label" parent="QuestPanel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Diệt quái thường: 0/10 (gọi Tinh Anh)"
+
+[node name="BreakthroughHint" type="Label" parent="QuestPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.9, 0.2, 1)
+theme_override_font_sizes/font_size = 12
+text = "Đủ Tu Vi! Nhấn [B] để Đột Phá!"
+
+[node name="TopRightCard" type="PanelContainer" parent="."]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -196.0
+offset_top = 12.0
+offset_right = -12.0
+offset_bottom = 166.0
+grow_horizontal = 0
+
+[node name="VBox" type="VBoxContainer" parent="TopRightCard"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Minimap" type="Control" parent="TopRightCard/VBox"]
+custom_minimum_size = Vector2(170, 115)
+layout_mode = 2
+script = ExtResource("2_minimap")
+
+[node name="MapLabel" type="Label" parent="TopRightCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.65, 0.92, 1, 1)
+theme_override_font_sizes/font_size = 12
+text = "Tầng 1 - Ngoại Vi"
+horizontal_alignment = 1
+
+[node name="BottomLeftBar" type="HBoxContainer" parent="."]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 14.0
+offset_top = -54.0
+offset_right = 360.0
+offset_bottom = -14.0
+grow_vertical = 0
+theme_override_constants/separation = 8
+
+[node name="BagButton" type="Button" parent="BottomLeftBar"]
+layout_mode = 2
+text = "Túi đồ [I]"
+
+[node name="SaveButton" type="Button" parent="BottomLeftBar"]
+layout_mode = 2
+text = "Lưu Game"
+
+[node name="MenuButton" type="Button" parent="BottomLeftBar"]
+layout_mode = 2
+text = "Chọn Tông Môn"
+
+[node name="InventoryPanel" type="PanelContainer" parent="."]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 14.0
+offset_top = -270.0
+offset_right = 310.0
+offset_bottom = -64.0
+grow_vertical = 0
+
+[node name="VBox" type="VBoxContainer" parent="InventoryPanel"]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="InventoryPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.85, 0.4, 1)
+text = "Túi Vật Liệu"
+
+[node name="InventoryLabel" type="Label" parent="InventoryPanel/VBox"]
+layout_mode = 2
+text = "(Trống)"
+autowrap_mode = 2
+
+[node name="BottomRightBar" type="HBoxContainer" parent="."]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -920.0
+offset_top = -58.0
+offset_right = -14.0
+offset_bottom = -14.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_constants/separation = 8
+alignment = 2
+
+[node name="BreakthroughButton" type="Button" parent="BottomRightBar"]
+layout_mode = 2
+text = "Đột Phá [B]"
+
+[node name="AutoAttackButton" type="Button" parent="BottomRightBar"]
+layout_mode = 2
+text = "Tự đánh: Tắt"
+
+[node name="RefineButton" type="Button" parent="BottomRightBar"]
+layout_mode = 2
+text = "Đả Tọa [R]"
+
+[node name="Skill1Button" type="Button" parent="BottomRightBar"]
+layout_mode = 2
+text = "Chiêu [1]"
+
+[node name="Skill2Button" type="Button" parent="BottomRightBar"]
+layout_mode = 2
+text = "Chiêu [2]"
+
+[node name="ShieldButton" type="Button" parent="BottomRightBar"]
+layout_mode = 2
+text = "Hộ Thuẫn [E]"
+
+[node name="DashButton" type="Button" parent="BottomRightBar"]
+layout_mode = 2
+text = "Lướt [Space]"
+
+[node name="AttackButton" type="Button" parent="BottomRightBar"]
+layout_mode = 2
+text = "Đánh [J]"
+
+[node name="UltimateButton" type="Button" parent="BottomRightBar"]
+layout_mode = 2
+text = "Vạn Kiếm (0%)"
+
+[node name="ToastLabel" type="Label" parent="."]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -250.0
+offset_top = 24.0
+offset_right = 250.0
+offset_bottom = 64.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 0.9, 0.3, 1)
+theme_override_font_sizes/font_size = 20
+text = "ĐỘT PHÁ THÀNH CÔNG!"
+horizontal_alignment = 1
+
+[node name="GameOverPanel" type="PanelContainer" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -160.0
+offset_top = -80.0
+offset_right = 160.0
+offset_bottom = 80.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="GameOverPanel"]
+layout_mode = 2
+alignment = 1
+
+[node name="Label" type="Label" parent="GameOverPanel/VBox"]
+layout_mode = 2
+text = "Đạo hữu đã ngã xuống!"
+horizontal_alignment = 1
+
+[node name="RetryButton" type="Button" parent="GameOverPanel/VBox"]
+layout_mode = 2
+text = "Tu luyện lại"
+
+[node name="InventoryModal" parent="." instance=ExtResource("3_invmodal")]
+visible = false

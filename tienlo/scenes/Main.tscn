@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://src/Core/MapManager.cs" id="1_mapmgr"]
+[ext_resource type="PackedScene" path="res://scenes/Player.tscn" id="2_player"]
+[ext_resource type="PackedScene" path="res://scenes/HUD.tscn" id="3_hud"]
+
+[node name="Main" type="Node2D" node_paths=PackedStringArray("MapContainer", "Player")]
+script = ExtResource("1_mapmgr")
+FirstMapPath = "res://scenes/maps/Map1_NgoaiVi.tscn"
+MapContainer = NodePath("MapContainer")
+Player = NodePath("Player")
+
+[node name="MapContainer" type="Node2D" parent="."]
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+
+[node name="HUD" parent="." instance=ExtResource("3_hud")]
